@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "partscarfinder",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-u", "server.py"],
+      "port": 5050,
+      "autoPort": true
+    }
+  ]
+}

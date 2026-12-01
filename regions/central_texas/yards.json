@@ -1,0 +1,332 @@
+[
+  {
+    "name": "LKQ Pick Your Part — Austin",
+    "type": "Self-service u-pull",
+    "city": "Austin, TX",
+    "address": "7900 S Congress Ave (call to confirm)",
+    "phone": "1-800-962-2277",
+    "notes": "Only PYP yard in Central TX. Inventory sorted newest-first; flat per-part pricing.",
+    "links": [
+      {
+        "label": "Land Rover inventory",
+        "url": "https://www.pyp.com/inventory/austin-1234/?search=land%20rover"
+      },
+      {
+        "label": "Newest arrivals",
+        "url": "https://www.pyp.com/inventory/austin-1234/"
+      },
+      {
+        "label": "Part prices",
+        "url": "https://www.pyp.com/prices/austin-1234/"
+      }
+    ],
+    "lat": 30.1922,
+    "lon": -97.7407
+  },
+  {
+    "name": "Wrench A Part — Austin",
+    "type": "Self-service u-pull",
+    "city": "Del Valle, TX",
+    "address": "5055 Hwy 71 E",
+    "phone": "512-501-6946",
+    "notes": "~2,250 vehicles, $1 entry, open 7 days. Online inventory + arrival alerts.",
+    "links": [
+      {
+        "label": "Inventory search",
+        "url": "https://wrenchapart.com/vehicle-search"
+      },
+      {
+        "label": "Newest arrivals",
+        "url": "https://wrenchapart.com/recent-arrivals-in-austin"
+      }
+    ],
+    "lat": 30.1666,
+    "lon": -97.6178
+  },
+  {
+    "name": "Wrench A Part — Primo",
+    "type": "Self-service u-pull (premium)",
+    "city": "Del Valle, TX",
+    "address": "5021 E Hwy 71",
+    "phone": "512-247-2211",
+    "notes": "Newer/cleaner stock than the main yard. $1 entry, open 7 days.",
+    "links": [
+      {
+        "label": "Inventory search",
+        "url": "https://wrenchapart.com/vehicle-search"
+      },
+      {
+        "label": "Newest arrivals",
+        "url": "https://wrenchapart.com/recent-arrivals-in-primo"
+      }
+    ],
+    "lat": 30.1666,
+    "lon": -97.6178
+  },
+  {
+    "name": "Austin Pick-A-Part & Auto Salvage",
+    "type": "Full-service (they pull)",
+    "city": "Austin, TX",
+    "address": "1319 S FM 973",
+    "phone": "512-926-2002",
+    "notes": "No online inventory — call. Mon–Fri 8–5, Sat 9–4.",
+    "links": [],
+    "lat": 30.2672,
+    "lon": -97.7431
+  },
+  {
+    "name": "Fidel's Auto Salvage",
+    "type": "Full-service + optional u-pull",
+    "city": "Cedar Creek (Bastrop), TX",
+    "address": "1552 State Hwy 71 W",
+    "phone": "512-247-5400",
+    "notes": "Hybrid pricing, transmission rebuilds, installs. Mon–Sat 9–6.",
+    "links": [],
+    "lat": 30.0813,
+    "lon": -97.5017
+  },
+  {
+    "name": "LKQ Central Texas — Goodwin",
+    "type": "Full-service (LKQ corporate)",
+    "city": "New Braunfels, TX",
+    "address": "5545 Goodwin Ln",
+    "phone": "800-444-0211",
+    "notes": "Recycled OEM parts by phone/quote. Mon–Fri 8–5.",
+    "links": [
+      {
+        "label": "Location page",
+        "url": "https://locations.lkqcorp.com/us/tx/new-braunfels/5545-goodwin-lane/"
+      }
+    ],
+    "lat": 29.703,
+    "lon": -98.1245
+  },
+  {
+    "name": "Snyder's Certified Auto & Truck Parts",
+    "type": "Full-service (ARA certified)",
+    "city": "Holland, TX",
+    "address": "24549 State Hwy 95",
+    "phone": "254-657-2747",
+    "notes": "Since 1988; inventory surfaces via Car-Part.com. Mon–Fri 8–5.",
+    "links": [
+      {
+        "label": "Inventory search",
+        "url": "https://snydersalvage.com/search-inventory/"
+      },
+      {
+        "label": "Car-Part storefront",
+        "url": "http://trade1085.car-part.com/"
+      }
+    ],
+    "lat": 30.8785,
+    "lon": -97.4028
+  },
+  {
+    "name": "Budget Wrench A Part — Belton",
+    "type": "Self-service u-pull",
+    "city": "Belton, TX",
+    "address": "4497 US Hwy 190 W",
+    "phone": "254-831-4905",
+    "notes": "Serves Killeen/Temple.",
+    "links": [
+      {
+        "label": "Inventory search",
+        "url": "https://wrenchapart.com/vehicle-search"
+      },
+      {
+        "label": "Newest arrivals",
+        "url": "https://wrenchapart.com/recent-arrivals-in-belton"
+      }
+    ],
+    "lat": 31.056,
+    "lon": -97.4642
+  },
+  {
+    "name": "Wrench A Part — San Antonio",
+    "type": "Self-service u-pull",
+    "city": "San Antonio, TX",
+    "address": "5814 Interstate 10 E",
+    "phone": "210-951-5000",
+    "notes": "$1 entry, open 7 days.",
+    "links": [
+      {
+        "label": "Inventory search",
+        "url": "https://wrenchapart.com/vehicle-search"
+      },
+      {
+        "label": "Newest arrivals",
+        "url": "https://wrenchapart.com/recent-arrivals-in-san-antonio"
+      }
+    ],
+    "lat": 29.4241,
+    "lon": -98.4936
+  },
+  {
+    "name": "Wrench A Part — Roosevelt",
+    "type": "Self-service u-pull",
+    "city": "San Antonio, TX",
+    "address": "10606 Roosevelt Ave",
+    "phone": "210-686-0365",
+    "notes": "~2,674 vehicles listed.",
+    "links": [
+      {
+        "label": "Inventory search",
+        "url": "https://wrenchapart.com/vehicle-search"
+      },
+      {
+        "label": "Newest arrivals",
+        "url": "https://wrenchapart.com/recent-arrivals-in-roosevelt"
+      }
+    ],
+    "lat": 29.4241,
+    "lon": -98.4936
+  },
+  {
+    "name": "Pick-N-Pull San Antonio (independent)",
+    "type": "Self-service u-pull",
+    "city": "San Antonio, TX",
+    "address": "11795 Applewhite Rd",
+    "phone": "210-298-5420",
+    "notes": "Stocks back to the 1970s — best walk-in odds for a 90s Disco. Not the national chain.",
+    "links": [
+      {
+        "label": "All Land Rovers",
+        "url": "https://www.picknpullsa.com/inventory?make=LAND+ROVER"
+      },
+      {
+        "label": "Yard map",
+        "url": "https://www.picknpullsa.com/yard-map"
+      }
+    ],
+    "lat": 29.4241,
+    "lon": -98.4936
+  },
+  {
+    "name": "AAA Auto Recyclers",
+    "type": "Self-service u-pull",
+    "city": "San Antonio, TX",
+    "address": "11725 State Hwy 16 S",
+    "phone": "210-298-5434",
+    "notes": "1,500+ vehicles; independent parts pullers on site. Open 7 days 8–5.",
+    "links": [],
+    "lat": 29.4241,
+    "lon": -98.4936
+  },
+  {
+    "name": "BYOT Auto Parts — Waco",
+    "type": "Self-service u-pull",
+    "city": "Elm Mott, TX",
+    "address": "14401 N I-35 Frontage Rd",
+    "phone": "254-272-3668",
+    "notes": "$2 entry, wheelbarrows/hoists provided. Also a Bryan/College Station yard.",
+    "links": [
+      {
+        "label": "Waco inventory",
+        "url": "https://www.byotautoparts.com/locations/waco/inventory/"
+      },
+      {
+        "label": "All locations",
+        "url": "https://www.byotautoparts.com/locations/"
+      }
+    ],
+    "lat": 31.681,
+    "lon": -97.0989
+  },
+  {
+    "name": "Kelley's Used Auto Parts",
+    "type": "Full-service",
+    "city": "Waco (Bellmead), TX",
+    "address": "2401 Bellmead Dr",
+    "phone": "254-799-1701",
+    "notes": "No online inventory — call.",
+    "links": [],
+    "lat": 31.5946,
+    "lon": -97.1089
+  },
+  {
+    "name": "Square Deal Auto Parts",
+    "type": "Full-service · ✓ verified Disco stock",
+    "city": "Natalia, TX",
+    "phone": "210-607-4399",
+    "notes": "Nearest verified Discovery stock to Austin (D2 4.0 engine, $485, Aug 2026).",
+    "links": [
+      {
+        "label": "Car-Part storefront",
+        "url": "http://recycler.car-part.com/SquareDealAutoPartsNatalia/"
+      }
+    ],
+    "lat": 29.1897,
+    "lon": -98.8625
+  },
+  {
+    "name": "Huntsville Salvage LLC",
+    "type": "Full-service · ✓ verified Disco stock",
+    "city": "Huntsville, TX",
+    "phone": "936-293-8000",
+    "notes": "Verified '96 Discovery 4.0 engine (Aug 2026).",
+    "links": [],
+    "lat": 30.7235,
+    "lon": -95.5508
+  },
+  {
+    "name": "Motorcars Ltd",
+    "type": "Land Rover / British specialty",
+    "city": "Houston, TX",
+    "address": "8101 Hempstead Rd",
+    "phone": "1-800-231-6563",
+    "notes": "JLR/British salvage since 1972. Phone orders only, $35 min, ships next-day.",
+    "links": [
+      {
+        "label": "LR used parts",
+        "url": "https://www.motorcarsltd.com/land-rover-used-parts.html"
+      }
+    ],
+    "lat": 29.7604,
+    "lon": -95.3698
+  },
+  {
+    "name": "Alpha Foreign Used Auto Parts",
+    "type": "Full-service import · ✓ verified Disco stock",
+    "city": "Houston, TX",
+    "phone": "281-447-6700",
+    "notes": "Verified '98 Discovery 4.0 tested engine, $600 — cheapest found (Aug 2026).",
+    "links": [],
+    "lat": 29.7604,
+    "lon": -95.3698
+  },
+  {
+    "name": "Lone Star Imports Used Auto Parts",
+    "type": "Full-service import · ✓ verified Disco stock",
+    "city": "Houston, TX",
+    "phone": "713-785-5151",
+    "notes": "Verified '97 Land Rover 4.0 engine (Aug 2026).",
+    "links": [],
+    "lat": 29.7604,
+    "lon": -95.3698
+  },
+  {
+    "name": "Exit 30 Imports",
+    "type": "Full-service import · ✓ verified Disco stock",
+    "city": "Alvarado, TX",
+    "phone": "817-401-5583",
+    "notes": "Verified two '98 Discovery engines, $800–850 (Aug 2026).",
+    "links": [
+      {
+        "label": "Car-Part storefront",
+        "url": "http://trade3850.car-part.com/"
+      }
+    ],
+    "lat": 32.4065,
+    "lon": -97.2117
+  },
+  {
+    "name": "All Star Import & American Auto",
+    "type": "Full-service import · ✓ verified Disco stock",
+    "city": "Kennedale, TX",
+    "phone": "817-572-5009",
+    "notes": "Verified two graded '97 Discovery 4.0 engines, $1050–1150 (Aug 2026).",
+    "links": [],
+    "lat": 32.6468,
+    "lon": -97.2259
+  }
+]
