@@ -199,3 +199,8 @@ reports the wall plainly and the deep links + bookmarklets carry you. Personal-u
   point the links + bookmarklet fallback still works.
 - eBay's official Browse API (OAuth) would be the ToS-clean upgrade if the
   deep link ever stops being enough.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The ZIP and city tables in `adapters/data` come from the
+US Census Bureau (public domain).
